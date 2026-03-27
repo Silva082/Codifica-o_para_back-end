@@ -1,0 +1,20 @@
+body {
+  font-family: 'Inter', sans-serif;
+}
+
+:root {
+  --laranja: #D97014;
+  --branco: #FFFFFF;
+  --erro: #FF0000;
+}
+
+.btn-laranja {
+  background: var(--laranja);
+  color: var(--branco);
+}
+
+.grupo-campo input.campo-erro {
+  border-color: #FF0000;
+  background: #fff5f5;
+}
+
